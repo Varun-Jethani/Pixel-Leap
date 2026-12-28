@@ -11,9 +11,9 @@ import requests
 from io import BytesIO
 import json
 from widgets import SettingSlider
-from userfetch import *
+#from userfetch import *
 from pygame.sprite import Group
-from loadmap import *
+#from loadmap import *
 
 
 pygame.init()
@@ -29,7 +29,7 @@ PLAYER_VEL = 5
 MASTER_VOLUME = 0.5
 font_path = "assets\\Fonts\\1_Minecraft-Regular.otf"
 screen = ''
-level = user_level()
+level = 0#user_level()
 
 window = pygame.display.set_mode((WIDTH,HEIGHT))
 clock = pygame.time.Clock()
@@ -456,7 +456,7 @@ class Fan(TrapBlock):
         self.animation_name = "Off"
         self.on()
     def on(self):
-        self.animation_name = "On"
+        self.animation_name = "On (24x8)"
     def off(self):
         self.animation_name = "Off"
 
